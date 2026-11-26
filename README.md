@@ -15,7 +15,7 @@ Pick your brands, set a style, copy live PNG URLs. When a brand redraws its logo
 
 Footerico turns hand-curated SVG brand marks into styled PNGs:
 
-- 75+ hand-tuned icons (social networks, messengers, files, and more)
+- 77 hand-tuned icons (social networks, messengers, files, and more)
 - 100 ready styles: flat, filled and outlined shapes (circle / rounded / square)
 - Separate colors for the logo and the shape, logo scale inside the shape
 - Optical centering and hand-made masks for monochrome
